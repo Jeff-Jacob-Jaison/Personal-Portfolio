@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Jeff</title>
+  <meta name="description"
+        content="Portfolio of Jeff, a front-end developer crafting clean, modern web interfaces with HTML, CSS, JavaScript, Figma, and Python projects." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Animated dual-layer neon wave background -->
+  <div id="bg-wrap">
+    <img id="bg-fallback" src="purplebg.jpg" alt="Purple neon gradient background" />
+  </div>
+
+  <!-- Sidebar overlay + sidebar -->
+  <div id="sidebarOverlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-header">
+      <span>Connect</span>
+      <button id="sidebarClose" class="btn btn-ghost" type="button" aria-label="Close connect menu">✕</button>
+    </div>
+
+    <div class="sidebar-links">
+      <a class="icon-link pop-link"
+         href="https://www.instagram.com/_jeffjacob_"
+         target="_blank"
+         rel="noreferrer"
+         aria-label="Visit Jeff on Instagram">
+        <img src="icons/instagram.png" alt="Instagram icon">
+        <span class="pop-label">Instagram</span>
+      </a>
+
+      <a class="icon-link pop-link"
+         href="https://www.linkedin.com/in/jeffjacobjaison"
+         target="_blank"
+         rel="noreferrer"
+         aria-label="Visit Jeff on LinkedIn">
+        <img src="icons/linkedin.png" alt="LinkedIn icon">
+        <span class="pop-label">LinkedIn</span>
+      </a>
+
+      <a class="icon-link pop-link"
+         href="https://github.com/Jeff-Jacob-Jaison"
+         target="_blank"
+         rel="noreferrer"
+         aria-label="Visit Jeff on GitHub">
+        <img src="icons/github.png" alt="GitHub icon">
+        <span class="pop-label">GitHub</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="nav-inner container">
+      <button id="logo" class="logo" type="button" aria-label="Open navigation menu">
+        <img src="ham.png" alt="" class="logo-icon logo-icon--ham">
+        <span class="logo-text logo-text--j">J.</span>
+      </button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Landing / Hero -->
+    <section id="home" class="hero section container">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <p class="greeting">Hey, I'm Jeff</p>
+          <h1 class="hero-title">Front end<br />Developer</h1>
+          <p class="hero-sub">
+            I build beautiful, usable websites and user interfaces. I design in Figma and bring ideas to life with HTML, CSS and JavaScript. I also explore ML and data projects.
+          </p>
+          <div class="hero-actions">
+            <a href="mailto:jeffjacob1527@gmail.com" class="btn btn-primary">
+              Get in touch
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile-photo" id="profilePhoto">
+            <img src="pfp.jpg" alt="Portrait of Jeff" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section container glass-panel">
+      <h2 class="section-title">About<span class="dot">.</span></h2>
+      <p class="about-text">
+        I blend creativity and tech: designing responsive interfaces in Figma and building them with HTML/CSS/JS. I explore machine learning and small data projects — always learning and creating meaningful digital experiences.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education section container">
+      <h2 class="section-title">Education<span class="dot">.</span></h2>
+      <div class="education-grid">
+        <div class="edu-card glass-panel">
+          <h3>BSc Computer Science</h3>
+          <p>Rajagiri College — currently studying with a focus on web and data</p>
+          <div class="year">2023 — Present</div>
+        </div>
+        <div class="edu-card glass-panel">
+          <h3>Certifications</h3>
+          <p>IBM Cognitive Classes, Data Analysis & Python</p>
+          <div class="year">2024 — 2025</div>
+        </div>
+        <div class="edu-card glass-panel">
+          <h3>Short Courses</h3>
+          <p>Web design & UI courses in Figma and accessibility training</p>
+          <div class="year">2022 — 2024</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills (infinite marquee style) -->
+    <section id="skills" class="skills section container">
+      <h2 class="section-title">Skills<span class="dot">.</span></h2>
+      <div class="skills-marquee">
+        <div id="skillsTrack" class="skills-track"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section container">
+      <h2 class="section-title">Projects<span class="dot">.</span></h2>
+      <div class="projects-grid">
+  <!-- 1 -->
+  <article class="project-card glass-panel">
+    <div class="project-media">
+      <img src="java_proj.png" alt="Electronics shop management dashboard built with Java Swing" class="project-image">
+    </div>
+    <h3>Electronics Shop Management ↗</h3>
+    <p>Created an E-commerce manager app using Java Swing.</p>
+  </article>
+
+  <!-- 2 -->
+  <article class="project-card glass-panel">
+    <div class="project-media">
+      <img src="py_proj_screen.png" alt="Typing simulator interface built with Python Tkinter" class="project-image">
+    </div>
+    <h3>Typing Simulator ↗</h3>
+    <p>Typing test built with Python Tkinter and visualizations.</p>
+  </article>
+
+  <!-- 3 -->
+  <article class="project-card glass-panel">
+    <div class="project-media">
+      <img src="Weather.png" alt="Customizable Weather App Ui using Figma" class="project-image">
+    </div>
+    <h3>Weather App ↗</h3>
+    <p>Customizable Weather App Ui using Figma.</p>
+  </article>
+
+  <!-- 4 -->
+  <article class="project-card glass-panel">
+    <div class="project-media">
+      <img src="Athenapath.png" alt="Responsive Career Analyser App Ui using Figma" class="project-image">
+    </div>
+    <h3>Athenapath ↗</h3>
+    <p>Responsive Career Analyser App Ui using Figma.</p>
+  </article>
+</div>
+
+
+    <!-- Contact section -->
+    <section id="contact" class="contact section container angled-glass glass-panel">
+      <h2 class="section-title">Contact<span class="dot">.</span></h2>
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <img src="icons/phone.png" alt="Phone icon" class="contact-icon">
+          <div>
+            <h3>Phone</h3>
+            <p>+91 80757 91048</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <img src="icons/mail.png" alt="Mail icon" class="contact-icon">
+          <div>
+            <h3>Email</h3>
+            <p>jeffjacob1527@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <img src="icons/location.png" alt="Location pin icon" class="contact-icon">
+          <div>
+            <h3>Location</h3>
+            <p>Kochi, Kerala, India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Jeff — front end developer
+  </footer>
+
+  <!-- Scripts: loaded after content for better performance -->
+  <script src="script.js"></script>
+</body>
+</html>
